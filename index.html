@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phần Mềm Quản Lý Giải Đấu KARATE</title>
+    <meta
+      name="description"
+      content="Phần mềm Desktop quản lý giải đấu Karate chuyên nghiệp dành cho Ban Tổ Chức. Bốc thăm thi đấu tự động, quản lý bảng đấu, xuất Sigma."
+    />
+    <meta property="og:title" content="Phần Mềm Quản Lý Giải Đấu KARATE" />
+    <meta
+      property="og:description"
+      content="Giải pháp toàn diện cho Ban Tổ Chức giải thi đấu Karate."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/jpeg" href="logo_web.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="nav-logo">
+          <img src="logo_web.jpg" alt="K-SPORT Logo" class="nav-logo-img" />
+          <span>K-SPORT</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#features" class="nav-link">Tính năng</a></li>
+          <li><a href="#workflow" class="nav-link">Quy trình</a></li>
+          <li><a href="#download" class="nav-link">Tải về</a></li>
+          <li><a href="#pricing" class="nav-link">Bảng giá</a></li>
+          <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fas fa-bolt"></i> Giải pháp chuyên nghiệp cho Ban Tổ Chức
+          </div>
+          <h1>
+            PHẦN MỀM QUẢN LÝ<br /><span class="gradient-text"
+              >GIẢI ĐẤU KARATE</span
+            >
+          </h1>
+          <p class="hero-description">
+            Hệ thống quản lý giải đấu toàn diện — từ bốc thăm thi đấu tự động,
+            quản lý bảng đấu, đến xuất kết quả Sigma. Tiết kiệm thời gian, nâng
+            cao hiệu quả tổ chức giải.
+          </p>
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-primary btn-lg">
+              <i class="fas fa-download"></i> Tải bản dùng thử
+            </a>
+            <a href="#pricing" class="btn btn-outline btn-lg">
+              <i class="fas fa-key"></i> Mua License
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">100+</span>
+              <span class="stat-label">Giải đấu</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">5000+</span>
+              <span class="stat-label">VĐV tham gia</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">99%</span>
+              <span class="stat-label">Hài lòng</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="laptop-mockup">
+            <div class="laptop-screen">
+              <div class="slider-track" id="sliderTrack">
+                <div class="slide">
+                  <img src="slide-1.jpg" alt="Dashboard" class="slide-img" />
+                </div>
+                <div class="slide">
+                  <img src="slide-2.png" alt="Quản lý VĐV" class="slide-img" />
+                </div>
+                <div class="slide">
+                  <img
+                    src="slide-3.png"
+                    alt="Bốc thăm thi đấu"
+                    class="slide-img"
+                  />
+                </div>
+                <div class="slide">
+                  <img src="slide-4.png" alt="Bảng đấu" class="slide-img" />
+                </div>
+                <div class="slide">
+                  <img
+                    src="slide-5.png"
+                    alt="Cập nhật kết quả"
+                    class="slide-img"
+                  />
+                </div>
+                <div class="slide">
+                  <img src="slide-6.png" alt="Xuất Sigma" class="slide-img" />
+                </div>
+              </div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Tính năng</span>
+          <h2>Hệ thống quản lý <span class="gradient-text">toàn diện</span></h2>
+          <p>Mọi công cụ bạn cần để tổ chức giải đấu Karate chuyên nghiệp</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-blue">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Quản lý vận động viên</h3>
+            <p>
+              Quản lý thông tin VĐV, phân loại theo CLB, hạng cân, nội dung thi
+              đấu.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-indigo">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h3>Quản lý huấn luyện viên</h3>
+            <p>Theo dõi thông tin HLV, gắn kết với CLB và danh sách VĐV.</p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-purple">
+              <i class="fas fa-random"></i>
+            </div>
+            <h3>Bốc thăm thi đấu tự động</h3>
+            <p>
+              Bốc thăm ngẫu nhiên, tự động tránh cùng CLB, seeding thông minh.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-cyan">
+              <i class="fas fa-sitemap"></i>
+            </div>
+            <h3>Quản lý bảng đấu</h3>
+            <p>
+              Hiển thị bảng đấu trực quan, dễ dàng theo dõi tiến trình giải.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-teal">
+              <i class="fas fa-keyboard"></i>
+            </div>
+            <h3>Nhập liệu thi đấu</h3>
+            <p>Giao diện nhập liệu nhanh chóng, chính xác cho từng trận đấu.</p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-green">
+              <i class="fas fa-sync-alt"></i>
+            </div>
+            <h3>Cập nhật kết quả</h3>
+            <p>Cập nhật kết quả theo thời gian thực, tự động thăng hạng VĐV.</p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-orange">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>Tổng kết toàn giải</h3>
+            <p>Tổng hợp huy chương, xếp hạng CLB, thống kê toàn giải.</p>
+          </div>
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon icon-rose">
+              <i class="fas fa-file-export"></i>
+            </div>
+            <h3>Xuất danh sách thi đấu</h3>
+            <p>
+              Xuất danh sách VĐV theo nội dung, CLB, phục vụ in ấn và báo cáo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Match Management Section  -->
+    <section class="section match-management" id="match-mgmt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Quản lý thi đấu</span>
+          <h2>
+            Theo dõi giải đấu <span class="gradient-text">thời gian thực</span>
+          </h2>
+          <p>Quản lý mọi trận đấu từ vòng loại đến chung kết</p>
+        </div>
+        <div class="match-features">
+          <div class="match-feature-card">
+            <div class="match-icon">
+              <i class="fas fa-list-ol"></i>
+            </div>
+            <div class="match-info">
+              <h3>Theo dõi thi đấu theo nội dung</h3>
+              <p>
+                Phân loại và theo dõi tiến trình từng nội dung Kata, Kumite
+                riêng biệt.
+              </p>
+            </div>
+          </div>
+          <div class="match-feature-card">
+            <div class="match-icon">
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <div class="match-info">
+              <h3>Quản lý điểm số từng trận</h3>
+              <p>
+                Nhập và quản lý điểm số chi tiết cho từng trận đấu, hỗ trợ nhiều
+                hình thức chấm điểm.
+              </p>
+            </div>
+          </div>
+          <div class="match-feature-card">
+            <div class="match-icon">
+              <i class="fas fa-tv"></i>
+            </div>
+            <div class="match-info">
+              <h3>Hiển thị bảng đấu theo thời gian thực</h3>
+              <p>
+                Bảng đấu cập nhật live, hiển thị trên màn hình lớn phục vụ khán
+                giả và trọng tài.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Export Section -->
+    <section class="section export-section" id="export">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Xuất file & Báo cáo</span>
+          <h2>Xuất dữ liệu <span class="gradient-text">chuyên nghiệp</span></h2>
+          <p>Đầy đủ các định dạng xuất cho mọi nhu cầu báo cáo</p>
+        </div>
+        <div class="export-grid">
+          <div class="export-card">
+            <div class="export-icon">
+              <i class="fas fa-file-pdf"></i>
+            </div>
+            <h3>Xuất Sigma</h3>
+            <p>
+              Xuất file Sigma chuẩn quốc tế, đúng định dạng yêu cầu của liên
+              đoàn.
+            </p>
+          </div>
+          <div class="export-card">
+            <div class="export-icon">
+              <i class="fas fa-building"></i>
+            </div>
+            <h3>Xuất kết quả theo CLB</h3>
+            <p>Tổng hợp kết quả thi đấu theo từng câu lạc bộ, đội tuyển.</p>
+          </div>
+          <div class="export-card">
+            <div class="export-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>Tổng hợp huy chương</h3>
+            <p>Bảng tổng sắp huy chương toàn giải, xếp hạng theo CLB.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="section workflow" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Quy trình</span>
+          <h2>4 bước <span class="gradient-text">đơn giản</span></h2>
+          <p>Quy trình sử dụng phần mềm nhanh chóng và trực quan</p>
+        </div>
+        <div class="workflow-steps">
+          <div class="workflow-step">
+            <div class="step-number">01</div>
+            <div class="step-icon">
+              <i class="fas fa-file-import"></i>
+            </div>
+            <h3>Nhập danh sách VĐV</h3>
+            <p>Import danh sách vận động viên từ file Excel hoặc nhập tay.</p>
+          </div>
+          <div class="workflow-connector">
+            <i class="fas fa-chevron-right"></i>
+          </div>
+          <div class="workflow-step">
+            <div class="step-number">02</div>
+            <div class="step-icon">
+              <i class="fas fa-random"></i>
+            </div>
+            <h3>Bốc thăm thi đấu</h3>
+            <p>Hệ thống tự động bốc thăm, sắp xếp bảng đấu thông minh.</p>
+          </div>
+          <div class="workflow-connector">
+            <i class="fas fa-chevron-right"></i>
+          </div>
+          <div class="workflow-step">
+            <div class="step-number">03</div>
+            <div class="step-icon">
+              <i class="fas fa-edit"></i>
+            </div>
+            <h3>Cập nhật kết quả</h3>
+            <p>Nhập kết quả từng trận, hệ thống tự động cập nhật bảng đấu.</p>
+          </div>
+          <div class="workflow-connector">
+            <i class="fas fa-chevron-right"></i>
+          </div>
+          <div class="workflow-step">
+            <div class="step-number">04</div>
+            <div class="step-icon">
+              <i class="fas fa-file-export"></i>
+            </div>
+            <h3>Xuất Sigma</h3>
+            <p>Xuất file kết quả Sigma chuẩn, sẵn sàng gửi các đoàn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section download" id="download">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Tải về</span>
+          <h2>Trải nghiệm <span class="gradient-text">ngay hôm nay</span></h2>
+          <p>Tải bản dùng thử miễn phí — Hỗ trợ Windows, macOS và Linux</p>
+        </div>
+        <div class="download-cards">
+          <div class="download-card">
+            <div class="download-icon">
+              <i class="fab fa-windows"></i>
+            </div>
+            <h3>Windows</h3>
+            <p class="download-ext">.exe</p>
+            <p class="download-desc">Tương thích Windows 10/11</p>
+            <a
+              href="https://drive.google.com/drive/folders/1wecjmYNkVngY76shK1yyZrPJEukiKVOP?usp=drive_link"
+              target="_blank"
+              class="btn btn-primary btn-block"
+            >
+              <i class="fas fa-download"></i> Tải Windows
+            </a>
+          </div>
+          <div class="download-card">
+            <div class="download-icon">
+              <i class="fab fa-apple"></i>
+            </div>
+            <h3>macOS</h3>
+            <p class="download-ext">.dmg</p>
+            <p class="download-desc">Tương thích macOS 12+</p>
+            <a
+              href="https://drive.google.com/drive/folders/1RCEG_ZHl45TIkzbsnA0vp96Njm0CSh--?usp=drive_link"
+              target="_blank"
+              class="btn btn-primary btn-block"
+            >
+              <i class="fas fa-download"></i> Tải macOS
+            </a>
+          </div>
+          <div class="download-card">
+            <div class="download-icon">
+              <i class="fab fa-linux"></i>
+            </div>
+            <h3>Linux</h3>
+            <p class="download-ext">.AppImage / .deb</p>
+            <p class="download-desc">Tương thích Ubuntu, Fedora, ...</p>
+            <a
+              href="https://drive.google.com/drive/folders/1DJVA6ExkRps8qnAglLt8o2C-3sfnLFl3?usp=sharing"
+              target="_blank"
+              class="btn btn-primary btn-block"
+            >
+              <i class="fas fa-download"></i> Tải Linux
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Bảng giá</span>
+          <h2>Chọn gói phù hợp <span class="gradient-text">cho bạn</span></h2>
+          <p>Đầu tư nhỏ — Hiệu quả lớn cho mỗi giải đấu</p>
+        </div>
+        <div class="pricing-cards">
+          <!-- Gói License -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <div class="pricing-icon">
+                <i class="fas fa-key"></i>
+              </div>
+              <h3>Gói License theo giải</h3>
+              <div class="pricing-price">
+                <span class="price-amount">400.000</span>
+                <span class="price-currency">VNĐ</span>
+              </div>
+              <p class="pricing-period">/ mỗi giải đấu</p>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <i class="fas fa-check-circle"></i> Quản lý vận động viên (VĐV)
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Quản lý huấn luyện viên
+                (HLV)
+              </li>
+              <li><i class="fas fa-check-circle"></i> Quản lý thư ký</li>
+              <li><i class="fas fa-check-circle"></i> Nhập liệu thi đấu</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Bốc thăm thi đấu tự động
+              </li>
+              <li><i class="fas fa-check-circle"></i> Xuất file Sigma</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Quản lý kết quả thi đấu
+              </li>
+              <li><i class="fas fa-check-circle"></i> Quản lý bảng điểm</li>
+            </ul>
+            <button
+              class="btn btn-outline btn-block btn-buy"
+              data-package="license"
+            >
+              <i class="fas fa-shopping-cart"></i> Mua License
+            </button>
+          </div>
+
+          <!-- Gói Hỗ trợ Online -->
+          <div class="pricing-card featured">
+            <div class="pricing-badge">Phổ biến nhất</div>
+            <div class="pricing-header">
+              <div class="pricing-icon">
+                <i class="fas fa-headset"></i>
+              </div>
+              <h3>Gói Hỗ trợ Online toàn giải</h3>
+              <div class="pricing-price">
+                <span class="price-amount">800.000</span>
+                <span class="price-currency">VNĐ</span>
+              </div>
+              <p class="pricing-period">/ mỗi giải đấu</p>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <i class="fas fa-check-circle"></i> Hỗ trợ nhập dữ liệu đầu vào
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Hỗ trợ vận hành online toàn
+                giải
+              </li>
+              <li><i class="fas fa-check-circle"></i> Xuất Sigma</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Xuất kết quả theo từng buổi
+              </li>
+              <li><i class="fas fa-check-circle"></i> Tổng kết toàn giải</li>
+            </ul>
+            <button
+              class="btn btn-primary btn-block btn-buy"
+              data-package="support"
+            >
+              <i class="fas fa-shopping-cart"></i> Mua gói Hỗ trợ
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Liên hệ</span>
+          <h2>Kết nối với <span class="gradient-text">chúng tôi</span></h2>
+          <p>Hỗ trợ tư vấn nhanh chóng qua Zalo hoặc Email</p>
+        </div>
+        <div class="contact-cards">
+          <a
+            href="https://zalo.me/0336440523"
+            target="_blank"
+            class="contact-card"
+          >
+            <div class="contact-icon zalo-icon">
+              <svg
+                viewBox="0 0 48 48"
+                width="32"
+                height="32"
+                fill="currentColor"
+              >
+                <path
+                  d="M24 4C12.95 4 4 12.95 4 24s8.95 20 20 20 20-8.95 20-20S35.05 4 24 4zm8.14 28.27H15.86c-1.06 0-1.93-.87-1.93-1.93v-.13c0-.53.22-1.04.6-1.41l10.49-10.97h-9.4c-.71 0-1.29-.58-1.29-1.29s.58-1.29 1.29-1.29h13.71c.93 0 1.68.75 1.68 1.68v.22c0 .45-.18.87-.49 1.19L20.36 29.69h11.78c.71 0 1.29.58 1.29 1.29s-.58 1.29-1.29 1.29z"
+                />
+              </svg>
+            </div>
+            <div class="contact-info">
+              <h3>Zalo</h3>
+              <p>0336 440 523</p>
+            </div>
+            <i class="fas fa-external-link-alt contact-arrow"></i>
+          </a>
+          <a href="mailto:luuquankarate@gmail.com" class="contact-card">
+            <div class="contact-icon email-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-info">
+              <h3>Email</h3>
+              <p>luuquankarate@gmail.com</p>
+            </div>
+            <i class="fas fa-external-link-alt contact-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <img
+              src="logo_web.jpg"
+              alt="K-SPORT Logo"
+              class="footer-logo-img"
+            />
+            <span>K-SPORT</span>
+          </div>
+          <p>&copy; 2026 K-SPORT — Phần mềm Quản lý Giải đấu Karate</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- QR Payment Popup -->
+    <div class="popup-overlay" id="qrPopup">
+      <div class="popup-content">
+        <button class="popup-close" id="popupClose">
+          <i class="fas fa-times"></i>
+        </button>
+        <div class="popup-header">
+          <i class="fas fa-qrcode"></i>
+          <h3>Thanh toán qua Chuyển khoản</h3>
+        </div>
+        <div class="popup-body">
+          <div class="qr-placeholder" id="qrDisplay">
+            <img src="qr-code.jpg" alt="QR Banking" class="qr-code-img" />
+          </div>
+          <div class="payment-info">
+            <div class="payment-package" id="paymentPackage">
+              <span class="package-label">Gói đã chọn:</span>
+              <span class="package-name" id="packageName"
+                >License theo giải</span
+              >
+              <span class="package-price" id="packagePrice">400.000 VNĐ</span>
+            </div>
+            <div class="payment-detail">
+              <span class="detail-label">Nội dung chuyển khoản:</span>
+              <div class="detail-value copyable" id="transferContent">
+                <code>KTGIAI + Số điện thoại</code>
+                <button class="copy-btn" title="Sao chép">
+                  <i class="fas fa-copy"></i>
+                </button>
+              </div>
+            </div>
+            <div class="payment-note">
+              <i class="fas fa-info-circle"></i>
+              <p>
+                Sau khi chuyển khoản, vui lòng gửi
+                <strong>bill chuyển khoản</strong> qua
+                <strong>Zalo: 0336 440 523</strong> để được kích hoạt License.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
